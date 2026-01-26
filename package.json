@@ -20,7 +20,7 @@
         "preact": "^10.19.3"
     },
     "devDependencies": {
-        "@playwright/test": "^1.40.1",
+        "@playwright/test": "^1.58.0",
         "@preact/preset-vite": "^2.10.2",
         "autoprefixer": "^10.4.16",
         "postcss": "^8.4.32",
